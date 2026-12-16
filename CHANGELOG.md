@@ -9,6 +9,11 @@ and this project follows [Semantic Versioning](https://semver.org/spec/v2.0.0.ht
 
 ## [Unreleased]
 
+## [1.6.0] - 2026-12-16
+
+A new Anime World with 21 characters for your sessions, and a cat that
+dances while Claude waits on you.
+
 - **Anime World.** A fifth character world with 21 new session characters:
   Ninja, Samurai, Magical Girl, Kitsune, Shrine Maiden, Mecha Pilot, Spiky
   Hero, Neko Girl, Oni, Lucky Cat, Onigiri, Pirate Captain, Caped Hero, Young

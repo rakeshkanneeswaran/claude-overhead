@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "version": "1.6.0",
+  "date": "2026-12-16",
+  "introduction": "A new Anime World with 21 characters for your sessions, and a cat that dances while Claude waits on you.",
+  "cards": [
+    {
+      "id": "anime-world",
+      "category": "feature",
+      "title": "The Anime World: 21 new characters",
+      "summary": "A fifth world in the character picker: ninjas, samurai, a magical girl, a kitsune, a mecha pilot, sports heroes, an oni, a lucky cat, an onigiri and more.",
+      "details": [
+        "Twenty of them have their own pose for when Claude needs you.",
+        "Like every other character, they are original pixel drawings made for Claude Overhead."
+      ],
+      "visual": {
+        "kind": "sprites",
+        "sprites": [
+          { "character": "anime.ninja" },
+          { "character": "anime.samurai" },
+          { "character": "anime.magical-girl" },
+          { "character": "anime.kitsune" },
+          { "character": "anime.shrine-maiden" },
+          { "character": "anime.mecha-pilot" },
+          { "character": "anime.spiky-hero" },
+          { "character": "anime.neko-girl" },
+          { "character": "anime.oni" },
+          { "character": "anime.pirate-captain" },
+          { "character": "anime.energy-fighter" },
+          { "character": "anime.onigiri" }
+        ]
+      }
+    },
+    {
+      "id": "dancing-cat",
+      "category": "feature",
+      "title": "A Dancing Cat",
+      "summary": "A new Animals character that dances from side to side while Claude waits on you, and bobs along while it works.",
+      "visual": {
+        "kind": "sprites",
+        "sprites": [{ "character": "animals.dancing-cat" }]
+      }
+    }
+  ]
+}
