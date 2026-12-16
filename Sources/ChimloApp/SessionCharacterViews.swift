@@ -261,7 +261,7 @@ struct CharacterPickerView: View {
             sectionTitle(world.displayName, count: characters.count)
             // An eager grid, not a lazy one: lazy layouts inside this panel's
             // scroll view can spin SwiftUI's placement on macOS (see the
-            // session list), and 46 small cells cost nothing to build.
+            // session list), and 68 small cells cost nothing to build.
             Grid(alignment: .topLeading, horizontalSpacing: 6, verticalSpacing: 6) {
                 ForEach(Self.rows(of: characters, columns: columnCount), id: \.first?.id) { row in
                     GridRow {

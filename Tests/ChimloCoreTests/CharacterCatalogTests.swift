@@ -2,7 +2,7 @@ import Foundation
 import Testing
 @testable import ChimloCore
 
-/// The characters are data: 46 grids typed by hand. A grid one pixel short or
+/// The characters are data: 68 grids typed by hand. A grid one pixel short or
 /// a letter missing from its palette would draw a broken character, so every
 /// one is checked.
 @Suite("Character catalogue")
@@ -10,7 +10,7 @@ struct CharacterCatalogTests {
     @Test("Every world has characters and the ids are unique and stable in form")
     func idsAndWorlds() {
         let all = CharacterCatalog.all
-        #expect(all.count == 46)
+        #expect(all.count == 68)
         #expect(Set(all.map(\.id)).count == all.count)
         for world in CharacterWorld.allCases {
             let inWorld = CharacterCatalog.characters(in: world)

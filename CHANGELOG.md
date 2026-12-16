@@ -9,6 +9,15 @@ and this project follows [Semantic Versioning](https://semver.org/spec/v2.0.0.ht
 
 ## [Unreleased]
 
+- **Anime World.** A fifth character world with 21 new session characters:
+  Ninja, Samurai, Magical Girl, Kitsune, Shrine Maiden, Mecha Pilot, Spiky
+  Hero, Neko Girl, Oni, Lucky Cat, Onigiri, Pirate Captain, Caped Hero, Young
+  Hunter, VR Swordsman, Volley Spiker, Striker, Energy Fighter, Night Mask,
+  Gentle Giant and Firefly Wanderer. Twenty of them have their own "your
+  turn" pose. Like every other character, they are original drawings.
+- **Dancing Cat.** A new Animals character that dances from side to side
+  while Claude waits on you.
+
 ## [1.5.0] - 2026-11-27
 
 A finished turn can now play a sound of its own, from 33 sounds in five
