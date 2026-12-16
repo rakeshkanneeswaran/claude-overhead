@@ -6,6 +6,7 @@ public enum CharacterWorld: String, CaseIterable, Codable, Sendable {
     case elementals
     case fantasy
     case cyber
+    case anime
 
     public var displayName: String {
         switch self {
@@ -13,6 +14,7 @@ public enum CharacterWorld: String, CaseIterable, Codable, Sendable {
         case .elementals: "Elementals"
         case .fantasy: "Fantasy World"
         case .cyber: "Cyber World"
+        case .anime: "Anime World"
         }
     }
 }
@@ -94,7 +96,7 @@ public struct CharacterSpriteGeometry: Equatable, Sendable {
 /// Every character the app ships. The artwork lives in CharacterArtwork.swift.
 public enum CharacterCatalog {
     public static let all: [SessionCharacter] =
-        animalsArtwork + elementalsArtwork + fantasyArtwork + cyberArtwork
+        animalsArtwork + elementalsArtwork + fantasyArtwork + cyberArtwork + animeArtwork
 
     private static let byID: [String: SessionCharacter] =
         Dictionary(all.map { ($0.id, $0) }, uniquingKeysWith: { first, _ in first })
